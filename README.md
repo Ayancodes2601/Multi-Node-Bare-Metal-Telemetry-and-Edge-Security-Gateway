@@ -69,6 +69,9 @@ A dual-MCU edge telemetry and tamper-monitoring system pairing a bare-metal **ST
 * **Development Mode:** Power both boards via separate USB ports (or ST-Link 3.3V + ESP32 USB) while maintaining a direct wire between STM32 `GND` and ESP32S `GND`.
 * **Standalone Deployment:** Supply 5V via the ESP32S Micro-USB port and jumper ESP32S `5V` (`VIN`) $\rightarrow$ STM32 `5V` and `GND` $\rightarrow$ `GND` so a single USB power supply drives both nodes and the MPU-6050 (`3.3V` regulated from the MCU rail).
 
+
+![Hardware Schematic](./STM32_ESp32s_secure_telemetry.jpg)
+
 ---
 
 ## Software & Toolchain Requirements
