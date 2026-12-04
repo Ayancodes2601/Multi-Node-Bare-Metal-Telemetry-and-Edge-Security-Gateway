@@ -142,7 +142,7 @@ The ESP32 gateway dispatches control frames to the STM32 sensor node and awaits 
    cd esp32_telemetry_gateway/main
    cp secrets.h.example secrets.h
    ```
-2. Edit `secrets.h` with your Wi-Fi credentials and MQTT broker URI.
+2. Edit `secrets.h` with your Wi-Fi credentials.
 3. Build, flash, and open the serial monitor via **ESP-IDF**:
    ```bash
    cd ..
