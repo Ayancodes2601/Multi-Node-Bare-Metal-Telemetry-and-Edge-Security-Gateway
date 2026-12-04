@@ -1,0 +1,30 @@
+# ==========================================
+# Secrets & Credentials (CRITICAL)
+# ==========================================
+esp32_telemetry_gateway/main/secrets.h
+
+# ==========================================
+# ESP-IDF (esp32_telemetry_gateway)
+# ==========================================
+esp32_telemetry_gateway/build/
+esp32_telemetry_gateway/sdkconfig.old
+esp32_telemetry_gateway/managed_components/
+esp32_telemetry_gateway/dependencies.lock
+
+# ==========================================
+# STM32CubeIDE (stm32_secure_sensor_node)
+# ==========================================
+stm32_secure_sensor_node/Debug/
+stm32_secure_sensor_node/Release/
+stm32_secure_sensor_node/.settings/
+stm32_secure_sensor_node/*.launch
+stm32_secure_sensor_node/.mxproject
+
+# ==========================================
+# OS & Editor Artifacts
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.swo
